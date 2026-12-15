@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08",
+ "checked": "2026-12-15",
  "stale_after_days_data_by_cadence": {
   "live": 7,
   "daily": 14,
@@ -16,55 +16,55 @@
  "results": {
   "nyc-pulse-mmr": {
    "newest": "2026-10-07",
-   "age_days": 61,
+   "age_days": 68,
    "cadence": "annual",
    "basis": "last commit",
    "stale_after_days": 365,
    "repo_pushed": "2026-10-07T13:42:50Z"
   },
   "jg-overdue-reports": {
-   "newest": "2026-12-08",
+   "newest": "2026-12-15",
    "age_days": 0,
    "cadence": "weekly",
    "basis": "last commit",
    "stale_after_days": 365,
-   "repo_pushed": "2026-12-08T00:25:01Z"
+   "repo_pushed": "2026-12-15T08:27:05Z"
   },
   "nycuriosity-council-legislation-trackers": {
-   "newest": "2026-12-07",
+   "newest": "2026-12-15",
    "age_days": 0,
    "cadence": "monthly",
    "basis": "last commit",
    "stale_after_days": 365,
-   "repo_pushed": "2026-12-07T23:15:20Z"
+   "repo_pushed": "2026-12-15T07:02:30Z"
   },
   "jg-audit-tracker": {
-   "newest": "2026-12-02",
-   "age_days": 5,
+   "newest": "2026-12-08",
+   "age_days": 7,
    "cadence": "weekly",
    "basis": "last commit",
    "stale_after_days": 365,
-   "repo_pushed": "2026-12-02T11:33:17Z"
+   "repo_pushed": "2026-12-08T01:18:07Z"
   },
   "muckrock-nyc": {
-   "newest": "2026-12-07",
+   "newest": "2026-12-15",
    "age_days": 0,
    "cadence": "live",
    "basis": "last commit",
    "stale_after_days": 365,
-   "repo_pushed": "2026-12-07T21:50:40Z"
+   "repo_pushed": "2026-12-15T01:33:31Z"
   },
   "jg-mamdani-transcripts": {
-   "newest": "2026-12-07",
+   "newest": "2026-12-15",
    "age_days": 0,
    "cadence": "daily",
    "basis": "last commit",
    "stale_after_days": 365,
-   "repo_pushed": "2026-12-07T13:43:23Z"
+   "repo_pushed": "2026-12-15T08:39:44Z"
   },
   "nyc-openrecords": {
    "newest": "2026-11-17",
-   "age_days": 20,
+   "age_days": 27,
    "cadence": "live",
    "basis": "last commit",
    "stale_after_days": 365,
@@ -72,7 +72,7 @@
   },
   "tedalcorn-nyc-shootings": {
    "newest": "2026-08-26",
-   "age_days": 103,
+   "age_days": 110,
    "cadence": "quarterly",
    "basis": "last commit",
    "stale_after_days": 365,
@@ -80,7 +80,7 @@
   },
   "crime-index-nyc": {
    "newest": "2026-08-21",
-   "age_days": 108,
+   "age_days": 115,
    "cadence": "monthly",
    "basis": "last commit",
    "stale_after_days": 365,
@@ -88,7 +88,7 @@
   },
   "jg-precinct-day": {
    "newest": "2026-12-03",
-   "age_days": 4,
+   "age_days": 11,
    "cadence": "live",
    "basis": "last commit",
    "stale_after_days": 365,
@@ -96,47 +96,47 @@
   },
   "justfix-who-owns-what": {
    "newest": "2026-09-25",
-   "age_days": 73,
+   "age_days": 80,
    "cadence": "live",
    "basis": "last commit",
    "stale_after_days": 365,
    "repo_pushed": "2026-09-25T16:38:19Z"
   },
   "city-limits-shelter-tracker": {
-   "newest": "2026-12-07",
+   "newest": "2026-12-15",
    "age_days": 0,
    "cadence": "daily",
    "basis": "last commit",
    "stale_after_days": 365,
-   "repo_pushed": "2026-12-07T01:52:43Z"
+   "repo_pushed": "2026-12-15T02:45:14Z"
   },
   "anhd-dap-portal": {
-   "newest": "2026-12-03",
-   "age_days": 4,
+   "newest": "2026-12-11",
+   "age_days": 3,
    "cadence": "daily",
    "basis": "last commit",
    "stale_after_days": 365,
-   "repo_pushed": "2026-12-03T19:18:09Z"
+   "repo_pushed": "2026-12-11T16:51:11Z"
   },
   "good-cause-nyc": {
    "newest": "2026-12-01",
-   "age_days": 6,
+   "age_days": 13,
    "cadence": "annual",
    "basis": "last commit",
    "stale_after_days": 365,
    "repo_pushed": "2026-12-01T13:25:07Z"
   },
   "dob-sidewalk-shed-map": {
-   "newest": "2026-12-04",
-   "age_days": 3,
+   "newest": "2026-12-14",
+   "age_days": 0,
    "cadence": "daily",
    "basis": "last commit",
    "stale_after_days": 365,
-   "repo_pushed": "2026-12-04T14:47:31Z"
+   "repo_pushed": "2026-12-14T14:49:15Z"
   },
   "subway-now-lite": {
    "newest": "2026-08-23",
-   "age_days": 106,
+   "age_days": 113,
    "cadence": "live",
    "basis": "last commit",
    "stale_after_days": 365,
@@ -144,7 +144,7 @@
   },
   "nyc-crash-mapper": {
    "newest": "2026-11-09",
-   "age_days": 28,
+   "age_days": 35,
    "cadence": "daily",
    "basis": "last commit",
    "stale_after_days": 365,
@@ -152,23 +152,23 @@
   },
   "howsmydrivingny": {
    "newest": "2026-12-01",
-   "age_days": 6,
+   "age_days": 14,
    "cadence": "live",
    "basis": "last commit",
    "stale_after_days": 365,
    "repo_pushed": "2026-12-01T04:24:12Z"
   },
   "ctbk-dev": {
-   "newest": "2026-12-07",
-   "age_days": 0,
+   "newest": "2026-12-13",
+   "age_days": 1,
    "cadence": "monthly",
    "basis": "last commit",
    "stale_after_days": 365,
-   "repo_pushed": "2026-12-07T23:08:10Z"
+   "repo_pushed": "2026-12-13T17:29:08Z"
   },
   "hows-my-enforcement": {
    "newest": "2026-10-17",
-   "age_days": 51,
+   "age_days": 58,
    "cadence": "monthly",
    "basis": "last commit",
    "stale_after_days": 365,
@@ -176,7 +176,7 @@
   },
   "nyc-public-space-whong": {
    "newest": "2026-09-22",
-   "age_days": 76,
+   "age_days": 84,
    "cadence": "live",
    "basis": "last commit",
    "stale_after_days": 365,
@@ -184,7 +184,7 @@
   },
   "schools-finder-publicworks": {
    "newest": "2026-11-03",
-   "age_days": 34,
+   "age_days": 41,
    "cadence": "daily",
    "basis": "last commit",
    "stale_after_days": 365,
@@ -192,7 +192,7 @@
   },
   "class-size-matters-utilization-map": {
    "newest": "2026-03-26",
-   "age_days": 256,
+   "age_days": 263,
    "cadence": "annual",
    "basis": "last commit",
    "stale_after_days": 365,
@@ -200,7 +200,7 @@
   },
   "betanyc-nyc-budget-explorer": {
    "newest": "2026-11-14",
-   "age_days": 23,
+   "age_days": 30,
    "cadence": "annual",
    "basis": "last commit",
    "stale_after_days": 365,
@@ -208,7 +208,7 @@
   },
   "sidewalk-chorus-property-tax-map": {
    "newest": "2025-11-01",
-   "age_days": 401,
+   "age_days": 408,
    "cadence": "annual",
    "basis": "last commit",
    "stale_after_days": 365,
@@ -216,7 +216,7 @@
   },
   "jg-pension-dashboard": {
    "newest": "2026-11-03",
-   "age_days": 34,
+   "age_days": 41,
    "cadence": "annual",
    "basis": "last commit",
    "stale_after_days": 365,
@@ -224,7 +224,7 @@
   },
   "the-pay-gap": {
    "newest": "2026-11-26",
-   "age_days": 11,
+   "age_days": 18,
    "cadence": "annual",
    "basis": "last commit",
    "stale_after_days": 365,
@@ -232,91 +232,91 @@
   },
   "betanyc-council-discretionary-explorer": {
    "newest": "2026-11-19",
-   "age_days": 18,
+   "age_days": 25,
    "cadence": "annual",
    "basis": "last commit",
    "stale_after_days": 365,
    "repo_pushed": "2026-11-19T17:44:12Z"
   },
   "databook-nyc": {
-   "newest": "2026-09-24",
-   "age_days": 74,
+   "newest": "2026-12-09",
+   "age_days": 6,
    "cadence": "daily",
    "basis": "last commit",
    "stale_after_days": 365,
-   "repo_pushed": "2026-09-24T14:59:56Z"
+   "repo_pushed": "2026-12-09T04:14:35Z"
   },
   "tr-fiscal-impacts-tracker": {
-   "newest": "2026-12-07",
+   "newest": "2026-12-15",
    "age_days": 0,
    "cadence": "monthly",
    "basis": "last commit",
    "stale_after_days": 365,
-   "repo_pushed": "2026-12-07T23:15:20Z"
+   "repo_pushed": "2026-12-15T07:02:30Z"
   },
   "intro-nyc": {
-   "newest": "2026-09-28",
-   "age_days": 70,
+   "newest": "2026-12-15",
+   "age_days": 0,
    "cadence": "daily",
    "basis": "last commit",
    "stale_after_days": 365,
-   "repo_pushed": "2026-09-28T12:48:37Z"
+   "repo_pushed": "2026-12-15T01:15:31Z"
   },
   "nyc-civic-calendar": {
    "newest": "2026-12-01",
-   "age_days": 6,
+   "age_days": 13,
    "cadence": "weekly",
    "basis": "last commit",
    "stale_after_days": 365,
    "repo_pushed": "2026-12-01T15:07:27Z"
   },
   "tr-cb-member-tracker": {
-   "newest": "2026-12-07",
+   "newest": "2026-12-15",
    "age_days": 0,
    "cadence": "monthly",
    "basis": "last commit",
    "stale_after_days": 365,
-   "repo_pushed": "2026-12-07T23:15:20Z"
+   "repo_pushed": "2026-12-15T07:02:30Z"
   },
   "cityscroll": {
-   "newest": "2026-12-08",
+   "newest": "2026-12-15",
    "age_days": 0,
    "cadence": "live",
    "basis": "last commit",
    "stale_after_days": 365,
-   "repo_pushed": "2026-12-08T00:14:04Z"
+   "repo_pushed": "2026-12-15T08:37:16Z"
   },
   "cleartext-911-city-records": {
    "newest": "2026-09-17",
-   "age_days": 81,
+   "age_days": 88,
    "cadence": "live",
    "basis": "last commit",
    "stale_after_days": 365,
    "repo_pushed": "2026-09-17T13:42:49Z"
   },
   "census-reporter": {
-   "newest": "2026-10-26",
-   "age_days": 42,
+   "newest": "2026-12-13",
+   "age_days": 1,
    "cadence": "annual",
    "basis": "last commit",
    "stale_after_days": 365,
-   "repo_pushed": "2026-10-26T13:33:54Z"
+   "repo_pushed": "2026-12-13T15:05:16Z"
   },
   "jg-building-age": {
    "newest": "2026-12-03",
-   "age_days": 4,
+   "age_days": 11,
    "cadence": "per",
    "basis": "last commit",
    "stale_after_days": 365,
    "repo_pushed": "2026-12-03T13:52:26Z"
   },
   "nyc-civil-service-exams-publicworks": {
-   "newest": "2026-12-07",
+   "newest": "2026-12-15",
    "age_days": 0,
    "cadence": "daily",
    "basis": "last commit",
    "stale_after_days": 365,
-   "repo_pushed": "2026-12-07T20:53:31Z"
+   "repo_pushed": "2026-12-15T03:44:49Z"
   }
  }
 }
