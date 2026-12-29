@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-29",
- "count": 143,
+ "count": 149,
  "results": {
   "nyc-pulse-mmr": {
    "url": "https://tedalcorn.org/nyc-mmr/",
@@ -212,6 +212,54 @@
   },
   "cja-pretrial-data-dashboards": {
    "url": "https://www.nycja.org/insights/people-in-community",
+   "code": 200,
+   "error": null,
+   "ok": true,
+   "fails": 0,
+   "last": "2026-12-29"
+  },
+  "cja-pretrial-data-dashboards#q1": {
+   "url": "https://www.nycja.org/insights/people-in-community",
+   "code": 200,
+   "error": null,
+   "ok": true,
+   "fails": 0,
+   "last": "2026-12-29"
+  },
+  "cja-pretrial-data-dashboards#q2": {
+   "url": "https://www.nycja.org/insights/new-offense",
+   "code": 200,
+   "error": null,
+   "ok": true,
+   "fails": 0,
+   "last": "2026-12-29"
+  },
+  "cja-pretrial-data-dashboards#q3": {
+   "url": "https://www.nycja.org/insights/prosecuted-criminal-cases",
+   "code": 200,
+   "error": null,
+   "ok": true,
+   "fails": 0,
+   "last": "2026-12-29"
+  },
+  "cja-pretrial-data-dashboards#q4": {
+   "url": "https://www.nycja.org/insights/people-prosecuted",
+   "code": 200,
+   "error": null,
+   "ok": true,
+   "fails": 0,
+   "last": "2026-12-29"
+  },
+  "cja-pretrial-data-dashboards#q5": {
+   "url": "https://www.nycja.org/insights/cja-info-pretrial-outcomes",
+   "code": 200,
+   "error": null,
+   "ok": true,
+   "fails": 0,
+   "last": "2026-12-29"
+  },
+  "cja-pretrial-data-dashboards#q6": {
+   "url": "https://www.nycja.org/insights/court-case-outcomes",
    "code": 200,
    "error": null,
    "ok": true,
