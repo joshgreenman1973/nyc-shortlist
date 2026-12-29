@@ -737,22 +737,36 @@
      "maker": "New York City Criminal Justice Agency",
      "maker_type": "nonprofit",
      "name": "Pretrial Data Dashboards",
-     "summary": "Six dashboards on what happens between arrest and verdict: how many people are prosecuted, how many await trial at home, how many are rearrested while released and how cases end.",
-     "why": "Each opens with a plain question and numbers through July 2026, which puts the argument over bail on data instead of anecdote.",
+     "summary": "Six dashboards that follow criminal cases from arrest to sentence: how many are prosecuted, who is released before trial and how, how many of those people are arrested again and how cases end.",
+     "why": "It puts current numbers on the questions at the center of the bail debate. Most of the dashboards can be filtered by borough and by how serious the charge is, and most go back to 2019.",
      "questions": [
-      "Do people released before trial get arrested again?",
+      "How many people are awaiting trial at home, and on what charges?",
+      "How often are people released before trial arrested again?",
+      "How many criminal cases does the city prosecute, borough by borough?",
+      "How many people are prosecuted more than once in a year?",
+      "How often do judges set bail, order supervised release or let people go?",
       "How do criminal cases usually end?"
      ],
-     "caveat": "Included by the editor's judgment: it names its sources only as court data, not the datasets. The agency is city-funded and advises judges on release, so it is part of the system it measures.",
-     "data": "The agency's own records on prosecuted arrests and case outcomes",
-     "freshness": "Monthly; data through July 2026",
+     "question_links": {
+      "How many people are awaiting trial at home, and on what charges?": "https://www.nycja.org/insights/people-in-community",
+      "How often are people released before trial arrested again?": "https://www.nycja.org/insights/new-offense",
+      "How many criminal cases does the city prosecute, borough by borough?": "https://www.nycja.org/insights/prosecuted-criminal-cases",
+      "How many people are prosecuted more than once in a year?": "https://www.nycja.org/insights/people-prosecuted",
+      "How often do judges set bail, order supervised release or let people go?": "https://www.nycja.org/insights/cja-info-pretrial-outcomes",
+      "How do criminal cases usually end?": "https://www.nycja.org/insights/court-case-outcomes"
+     },
+     "caveat": "The six end at different points: people awaiting trial runs through September 2026, new arrests only through 2025. Most cases from mid-2026 are still open, so their outcomes will change. \"Arrested again\" counts only new arrests in the city that were prosecuted. Included by the editor's judgment: it names its source only as court data, and the city-funded agency gives judges information on the people whose release it measures.",
+     "data": "Court data the agency compiles, plus its own interviews before arraignment",
+     "freshness": "Updated November 2026",
      "index": [
-      "Do people released before trial get rearrested?"
+      "Do people released before trial get rearrested?",
+      "How many people are awaiting trial?",
+      "How do criminal cases usually end?"
      ],
      "check_url": "https://www.nycja.org/insights/people-in-community",
      "quality": {
       "cadence": "monthly",
-      "updated": "2026-07",
+      "updated": "2026-11",
       "signals": [
        "method",
        "maintained",
@@ -761,7 +775,9 @@
      },
      "agencies": [
       "Courts"
-     ]
+     ],
+     "shot_url": "https://www.nycja.org/insights/people-in-community",
+     "shot_scroll": 880
     },
     {
      "id": "vera-ny-data-hub",
@@ -4043,7 +4059,7 @@
   },
   {
    "date": "2026-12-28",
-   "note": "Sidewalk Chorus's property tax map came off: it still shows the 2025-26 tax year, more than a year after its last update. CJA's pretrial dashboards moved to a new address on the agency's site."
+   "note": "Sidewalk Chorus's property tax map came off: it still shows the 2025-26 tax year, more than a year after its last update. The Criminal Justice Agency's pretrial dashboards moved to a new address; their entry was rechecked, corrected and linked to each of the six dashboards."
   }
  ]
 }

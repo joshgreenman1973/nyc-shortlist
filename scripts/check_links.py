@@ -34,6 +34,9 @@ def entries(data):
                 # check_url: a page on the same site that returns a clean status
                 # when the linked page renders fine but reports an error code.
                 yield e["id"], e.get("check_url") or e["url"]
+                # Pages a card's sample questions link to directly.
+                for n, u in enumerate(e.get("question_links", {}).values(), 1):
+                    yield f"{e['id']}#q{n}", u
 
 
 def probe(url):

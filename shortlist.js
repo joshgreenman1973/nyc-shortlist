@@ -259,7 +259,8 @@
   };
 
   App.prototype.pickHTML = function (e, areaName) {
-    var qs = (e.questions || []).map(function (q) { return "<li>" + esc(q) + "</li>"; }).join("");
+    var qs = (e.questions || []).map(function (q) { var u = (e.question_links || {})[q];
+      return "<li>" + (u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(q) + "</a>" : esc(q)) + "</li>"; }).join("");
     return '<li class="card pick" id="t-' + esc(e.id) + '">' +
       this.shotHTML(e, true) + this.tagline(e, areaName) +
       '<h3><a href="' + esc(e.url) + '" target="_blank" rel="noopener">' + esc(e.name) + '&nbsp;<span class="arrow" aria-hidden="true">&#8599;</span></a></h3>' +

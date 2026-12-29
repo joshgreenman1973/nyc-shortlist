@@ -12,7 +12,7 @@ The same tests were then applied to tools by Vital City, its editor Josh Greenma
 
 ## The two tests
 
-Every tool on the page was tested against both on Sept. 28, 2026. The full rubric is `research/RUBRIC.md` in the working files. Fourteen tools failed one test and are listed anyway by the editor's decision (Sept. 30, 2026); each says what it is missing under "Keep in mind." One Vital City tool that failed, the Assault Tracker, stays off because Vital City has not published it.
+Every tool on the page was tested against both on Sept. 28, 2026. The full rubric is `research/RUBRIC.md` in the working files. Fourteen tools failed one test and are listed anyway by the editor's decision (Sept. 30, 2026); each says what it is missing under "Keep in mind." One of the fourteen, the property tax map, came off on Dec. 28, 2026, after more than a year without an update. One Vital City tool that failed, the Assault Tracker, stays off because Vital City has not published it.
 
 **Current.** One of:
 - Live or automated, with evidence of an update in the past 30 days.
