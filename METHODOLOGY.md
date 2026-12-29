@@ -1,6 +1,6 @@
 # How the list was made
 
-Sept. 28 to Oct. 1, 2026. 144 tools listed, from 542 reviewed.
+Sept. 28 to Oct. 1, 2026. 143 tools listed, from 542 reviewed.
 
 ## Search
 

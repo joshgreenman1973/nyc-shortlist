@@ -733,7 +733,7 @@
     },
     {
      "id": "cja-pretrial-data-dashboards",
-     "url": "https://www.nycja.org/data",
+     "url": "https://www.nycja.org/pretrial-dashboards",
      "maker": "New York City Criminal Justice Agency",
      "maker_type": "nonprofit",
      "name": "Pretrial Data Dashboards",
@@ -749,7 +749,7 @@
      "index": [
       "Do people released before trial get rearrested?"
      ],
-     "check_url": "https://www.nycja.org/data/people-in-community",
+     "check_url": "https://www.nycja.org/insights/people-in-community",
      "quality": {
       "cadence": "monthly",
       "updated": "2026-07",
@@ -2646,37 +2646,6 @@
      "repo": "BetaNYC/nyc-budget-viz"
     },
     {
-     "id": "sidewalk-chorus-property-tax-map",
-     "url": "https://taxmap.sidewalkchorus.com/",
-     "maker": "Sebastian Hallum Clarke (Sidewalk Chorus)",
-     "maker_type": "independent-developer",
-     "name": "NYC Property Tax Map",
-     "summary": "Every property in the city colored by its effective tax rate. Search an address to see its tax bill and compare it with the neighbors'.",
-     "why": "It answers whether your property tax is fair far better than the Finance Department's own portal, which shows one lot at a time with no comparison.",
-     "questions": [
-      "Is my property tax rate higher than my neighbors'?",
-      "Why do some expensive homes pay lower rates?"
-     ],
-     "caveat": "Included by the editor's judgment: it still shows the 2025-26 tax year, and the 2026-27 roll is out. The maker argues for reform, though the numbers come straight from city data.",
-     "data": "Finance Department assessment and tax data",
-     "freshness": "2025-26 tax year",
-     "index": [
-      "Is my property tax fair?"
-     ],
-     "quality": {
-      "cadence": "annual",
-      "updated": "2025-10",
-      "signals": [
-       "method",
-       "open"
-      ]
-     },
-     "agencies": [
-      "Department of Finance"
-     ],
-     "repo": "sebthedev/NYC-Property-Tax-Map"
-    },
-    {
      "id": "jg-pension-dashboard",
      "url": "https://joshgreenman1973.github.io/nyc-pension-dashboard/",
      "maker": "Josh Greenman",
@@ -4071,6 +4040,10 @@
   {
    "date": "2026-09-30",
    "note": "Added Start here, browsing by agency and a list of questions no tool answers well. Fourteen tools that failed one test went on the list by the editor's judgment, each saying what it is missing. A third research round covered newsrooms, research institutions and uncovered subjects, and added two areas, immigration and health."
+  },
+  {
+   "date": "2026-12-28",
+   "note": "Sidewalk Chorus's property tax map came off: it still shows the 2025-26 tax year, more than a year after its last update. CJA's pretrial dashboards moved to a new address on the agency's site."
   }
  ]
 }
